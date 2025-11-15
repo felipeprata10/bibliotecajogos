@@ -1,0 +1,10 @@
+/home/morpheus/Documentos/bibliotecajogos/src/main/java/br/com/bibliotecajogos/bibliotecajogos/BibliotecajogosApplication.java
+/home/morpheus/Documentos/bibliotecajogos/src/main/java/br/com/bibliotecajogos/bibliotecajogos/config/DataInitializer.java
+/home/morpheus/Documentos/bibliotecajogos/src/main/java/br/com/bibliotecajogos/bibliotecajogos/controller/HomeController.java
+/home/morpheus/Documentos/bibliotecajogos/src/main/java/br/com/bibliotecajogos/bibliotecajogos/controller/JogoController.java
+/home/morpheus/Documentos/bibliotecajogos/src/main/java/br/com/bibliotecajogos/bibliotecajogos/model/Categoria.java
+/home/morpheus/Documentos/bibliotecajogos/src/main/java/br/com/bibliotecajogos/bibliotecajogos/model/Jogo.java
+/home/morpheus/Documentos/bibliotecajogos/src/main/java/br/com/bibliotecajogos/bibliotecajogos/repository/CategoriaRepository.java
+/home/morpheus/Documentos/bibliotecajogos/src/main/java/br/com/bibliotecajogos/bibliotecajogos/repository/JogoRepository.java
+/home/morpheus/Documentos/bibliotecajogos/src/main/java/br/com/bibliotecajogos/bibliotecajogos/service/CategoriaService.java
+/home/morpheus/Documentos/bibliotecajogos/src/main/java/br/com/bibliotecajogos/bibliotecajogos/service/JogoService.java

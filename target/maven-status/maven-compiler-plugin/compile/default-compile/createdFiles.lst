@@ -1,0 +1,10 @@
+br/com/bibliotecajogos/bibliotecajogos/controller/HomeController.class
+br/com/bibliotecajogos/bibliotecajogos/config/DataInitializer.class
+br/com/bibliotecajogos/bibliotecajogos/model/Jogo.class
+br/com/bibliotecajogos/bibliotecajogos/service/CategoriaService.class
+br/com/bibliotecajogos/bibliotecajogos/repository/CategoriaRepository.class
+br/com/bibliotecajogos/bibliotecajogos/repository/JogoRepository.class
+br/com/bibliotecajogos/bibliotecajogos/model/Categoria.class
+br/com/bibliotecajogos/bibliotecajogos/service/JogoService.class
+br/com/bibliotecajogos/bibliotecajogos/controller/JogoController.class
+br/com/bibliotecajogos/bibliotecajogos/BibliotecajogosApplication.class
